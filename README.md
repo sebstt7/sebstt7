@@ -40,7 +40,7 @@
 <table>
 <tr>
 <td width="420">
-<p>Estudante de ADS na Unisinos, cursando o Hackers do Bem e lendo <i>Redes de Computadores</i>, 6ª ed. (Andrew Tanenbaum).</p>
+<p>Cursando análise e desenvolvimento de sistemas na Unisinos.</p>
 <p><b>Foco:</b> <code>Blue Team</code> · <code>Python</code> · <code>SQL</code> · <code>Redes</code> · <code>Banco de dados</code></p>
 <p><sub>Sempre aprendendo a proteger sistemas e dados.</sub></p>
 </td>
