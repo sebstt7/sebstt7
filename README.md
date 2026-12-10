@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&color=A78BFA&center=true&vCenter=true&width=720&height=80&duration=8000&pause=2000&repeat=true&lines=SELECT+foco+FROM+sebstt7%3B;%3E+Blue+Team+%7C+Banco+de+dados" alt="Terminal SQL" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&color=A78BFA&center=true&vCenter=true&width=720&height=80&duration=5000&pause=2000&repeat=true&lines=SELECT+foco+FROM+sebstt7%3B;%3E+Blue+Team+%7C+Banco+de+dados" alt="Terminal SQL" />
 
 # Oi, eu sou Sebastian Santa Maria 
 
-<em>Estudante de ADS na Unisinos, focado em cibersegurança defensiva e banco de dados.</em>
+<em>Estudante de análise e desenvolvimento de sistemas na Unisinos, focado em cibersegurança defensiva e banco de dados.</em>
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Ciberseguran%C3%A7a+defensiva;Banco+de+dados;Estudante+de+ADS" alt="" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Ciberseguran%C3%A7a+defensiva;Banco+de+dados;Estudante+de+ADS" alt="" />
 
 ![Visitas](https://komarev.com/ghpvc/?username=sebstt7&label=Visitas&color=7c3aed&style=flat)
 
@@ -53,12 +53,8 @@
 </div>
 
 ---
+<p align="center">
+ <code>COMMIT; -- obrigado pela visita</code>
+ </p>
 
-<div align="center">
-
-<em>📫 Quer conversar? Me chame no LinkedIn ou por email.</em>
-
-</div>
-
-<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
