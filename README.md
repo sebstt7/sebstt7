@@ -46,7 +46,7 @@
 </td>
 <td width="240">
 <p><code>AO VIVO</code></p>
-<p><!--stats--><b>9</b> repos<br><b>2</b> estrelas<br><b>130</b> contribuições<br><b>2</b> seguidores<!--/stats--></p>
+<p><!--stats--><b>9</b> repos<br><b>2</b> estrelas<br><b>134</b> contribuições<br><b>2</b> seguidores<!--/stats--></p>
 </td>
 </tr>
 </table>
